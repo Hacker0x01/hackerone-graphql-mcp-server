@@ -164,3 +164,5 @@ docker buildx rm multiarch
 
 This project depends on [Apollo MCP Server](https://github.com/apollographql/apollo-mcp-server), which is licensed under the **MIT License**.  
 Your use of this image includes use of Apollo MCP Server under its license; please review the upstream LICENSE.  
+
+bug bounty
