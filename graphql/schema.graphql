@@ -61742,4 +61742,4 @@ type updateOrganizationLockedgSamlProviderPayload implements MutationResult {
   was_successful: Boolean!
 }
 type Query { version: String }
-# bug bounty
+# bug bounty H1
