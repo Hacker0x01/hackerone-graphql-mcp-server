@@ -61741,3 +61741,5 @@ type updateOrganizationLockedgSamlProviderPayload implements MutationResult {
   saml_provider: SamlProvider
   was_successful: Boolean!
 }
+type Query { version: String }
+# bug bounty H1
