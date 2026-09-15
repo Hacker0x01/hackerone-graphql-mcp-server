@@ -142,7 +142,7 @@ docker buildx rm multiarch
    npx @modelcontextprotocol/inspector
    ```
 
-3. **Connect to the HackerOne MCP server from the web interface:**
+2. **Connect to the HackerOne MCP server from the web interface:**
 
    Command:
    ```sh
@@ -152,8 +152,10 @@ docker buildx rm multiarch
    Arguments:
    
    ```sh
-   run -i --rm -e ENDPOINT=http://host.docker.internal:3000/graphql -e TOKEN=<TOKEN> -e ALLOW_MUTATIONS=all hackertwo/hackerone-graphql-mcp-server:1.0.5
+   run -i --rm -e ENDPOINT=http://host.docker.internal:3000/graphql -e TOKEN=<TOKEN> -e MUTATION_MODE=all hackertwo/hackerone-graphql-mcp-server:1.0.7
    ```
+
+   `ALLOW_MUTATIONS` remains supported as a backwards-compatible alias, but new configurations should use `MUTATION_MODE`.
 
 ## Issues & Contributions
 
